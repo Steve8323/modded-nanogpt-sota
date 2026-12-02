@@ -1,0 +1,179 @@
+{
+  "modal_app": "ap-2O6Z8TDPBSmifpyGnuVUnU",
+  "hardware": "8 NVIDIA H100 80GB HBM3, 620.70.06, 1980 MHz",
+  "zero_p_inverse": true,
+  "phase1_n12_val_loss": {
+    "n": 12,
+    "mean": 3.27736,
+    "std": 0.00113,
+    "min": 3.27572,
+    "max": 3.27872,
+    "t": -8.131,
+    "p": 2.798664793233991e-06
+  },
+  "phase1_n12_time_ms": {
+    "mean": 29622.5,
+    "std": 78.6,
+    "min": 29476,
+    "max": 29712
+  },
+  "heldout_n14_val_loss": {
+    "n": 14,
+    "mean": 3.27748,
+    "std": 0.00108,
+    "min": 3.27572,
+    "max": 3.27872,
+    "t": -8.733,
+    "p": 4.2265816600138703e-07
+  },
+  "all_n20_val_loss": {
+    "n": 20,
+    "mean": 3.27755,
+    "std": 0.00137,
+    "min": 3.2751,
+    "max": 3.2808,
+    "t": -7.964,
+    "p": 8.967090441698726e-08
+  },
+  "interleaved_standalone": {
+    "cand_times_ms": [
+      29358,
+      29478
+    ],
+    "cand_mean_ms": 29418.0,
+    "base414_times_ms": [
+      29787,
+      29878
+    ],
+    "base414_mean_ms": 29832.5,
+    "paired_deltas_ms": [
+      -429,
+      -400
+    ],
+    "mean_delta_ms": -414.5,
+    "est_delta_vs_pr407_ms": -659.5,
+    "welch_t": -5.505,
+    "welch_p": 0.03663662115423093,
+    "cand_val_losses": [
+      3.2781,
+      3.2783
+    ],
+    "base414_val_losses": [
+      3.2791,
+      3.2786
+    ]
+  },
+  "all_n14_vs_base_time": {
+    "cand_n14_mean_ms": 29593.3,
+    "base414_mean_ms": 29832.5,
+    "delta_ms": -239.2,
+    "welch_t": -4.46,
+    "welch_p": 0.05091545125756361
+  },
+  "phase1_runs": [
+    {
+      "name": "cert_s100",
+      "seed": 100,
+      "train_time_ms": 29476,
+      "val_loss": 3.27769
+    },
+    {
+      "name": "cert_s101",
+      "seed": 101,
+      "train_time_ms": 29483,
+      "val_loss": 3.27605
+    },
+    {
+      "name": "cert_s102",
+      "seed": 102,
+      "train_time_ms": 29602,
+      "val_loss": 3.27851
+    },
+    {
+      "name": "cert_s103",
+      "seed": 103,
+      "train_time_ms": 29683,
+      "val_loss": 3.27572
+    },
+    {
+      "name": "cert_s104",
+      "seed": 104,
+      "train_time_ms": 29620,
+      "val_loss": 3.27611
+    },
+    {
+      "name": "cert_s105",
+      "seed": 105,
+      "train_time_ms": 29697,
+      "val_loss": 3.2768
+    },
+    {
+      "name": "cert_s106",
+      "seed": 106,
+      "train_time_ms": 29615,
+      "val_loss": 3.27745
+    },
+    {
+      "name": "cert_s107",
+      "seed": 107,
+      "train_time_ms": 29712,
+      "val_loss": 3.27872
+    },
+    {
+      "name": "cert_s108",
+      "seed": 108,
+      "train_time_ms": 29688,
+      "val_loss": 3.27623
+    },
+    {
+      "name": "cert_s109",
+      "seed": 109,
+      "train_time_ms": 29612,
+      "val_loss": 3.27804
+    },
+    {
+      "name": "cert_s110",
+      "seed": 110,
+      "train_time_ms": 29687,
+      "val_loss": 3.27871
+    },
+    {
+      "name": "cert_s111",
+      "seed": 111,
+      "train_time_ms": 29595,
+      "val_loss": 3.27826
+    }
+  ],
+  "standalone_cand": [
+    {
+      "name": "pair0_cand",
+      "seed": "random",
+      "train_time_ms": 29358,
+      "val_loss": 3.2781,
+      "uuid_log": "logs/19559886-ba4d-4329-b453-4bba5f16ffac.txt"
+    },
+    {
+      "name": "pair1_cand",
+      "seed": "random",
+      "train_time_ms": 29478,
+      "val_loss": 3.2783,
+      "uuid_log": "logs/d03429bf-061b-408d-9389-2543a943d8a9.txt"
+    }
+  ],
+  "standalone_base": [
+    {
+      "name": "pair0_base414",
+      "seed": "random",
+      "train_time_ms": 29787,
+      "val_loss": 3.2791,
+      "uuid_log": "logs/c849f280-e0d4-4d20-89e2-5c779ca5fb97.txt"
+    },
+    {
+      "name": "pair1_base414",
+      "seed": "random",
+      "train_time_ms": 29878,
+      "val_loss": 3.2786,
+      "uuid_log": "logs/0b82482d-c44e-4b11-a822-6377dcee5b1f.txt"
+    }
+  ]
+}

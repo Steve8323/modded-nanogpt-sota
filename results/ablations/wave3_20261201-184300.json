@@ -1,0 +1,178 @@
+{
+  "launch": "wave3_20261201-184300",
+  "smi": "      8 NVIDIA H100 80GB HBM3, 620.70.06, 1980 MHz\n",
+  "runs": [
+    {
+      "label": "0_base414_s0",
+      "cwd": "/base414",
+      "seed": 0,
+      "env": {},
+      "rc": 0,
+      "wall_s": 658.4,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2768,
+        "train_time_ms": 29915,
+        "step_avg_ms": 28.52,
+        "milestones": {
+          "25": 500,
+          "275": 4288,
+          "500": 10101,
+          "600": 12731,
+          "850": 22208,
+          "975": 27124,
+          "1049": 29734
+        }
+      }
+    },
+    {
+      "label": "1_w3_sys_rep_s0",
+      "cwd": "/cand_w3",
+      "seed": 0,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "1",
+        "STRATIFIED_SAMPLED_DW": "0",
+        "STRATIFIED_STAGE2_FRAC": "0.0",
+        "TIGHTA_ANVIL": "0",
+        "STAGE3_BWD_SHORT": "0",
+        "ROW_GAINS": "0",
+        "LAYER_ROPE": "0",
+        "POST_OVERLAP": "1",
+        "FAST_YARN": "1",
+        "TAIL_REP_EMA": "1",
+        "CPLM_RECENCY": "0",
+        "CPLM_HEADS": "1",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 499.9,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2779,
+        "train_time_ms": 29613,
+        "step_avg_ms": 28.23,
+        "milestones": {
+          "25": 517,
+          "275": 4293,
+          "500": 10051,
+          "600": 12653,
+          "850": 22169,
+          "975": 26829,
+          "1049": 29431
+        }
+      }
+    },
+    {
+      "label": "2_w3_cplm_rec_s0",
+      "cwd": "/cand_w3",
+      "seed": 0,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "1",
+        "STRATIFIED_SAMPLED_DW": "0",
+        "STRATIFIED_STAGE2_FRAC": "0.0",
+        "TIGHTA_ANVIL": "0",
+        "STAGE3_BWD_SHORT": "0",
+        "ROW_GAINS": "0",
+        "LAYER_ROPE": "0",
+        "POST_OVERLAP": "1",
+        "FAST_YARN": "1",
+        "TAIL_REP_EMA": "1",
+        "CPLM_RECENCY": "1",
+        "CPLM_HEADS": "1",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 537.6,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2776,
+        "train_time_ms": 29718,
+        "step_avg_ms": 28.33,
+        "milestones": {
+          "25": 596,
+          "275": 4380,
+          "500": 10157,
+          "600": 12765,
+          "850": 22290,
+          "975": 26960,
+          "1049": 29563
+        }
+      }
+    },
+    {
+      "label": "3_w3_cplm_2h_s0",
+      "cwd": "/cand_w3",
+      "seed": 0,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "1",
+        "STRATIFIED_SAMPLED_DW": "0",
+        "STRATIFIED_STAGE2_FRAC": "0.0",
+        "TIGHTA_ANVIL": "0",
+        "STAGE3_BWD_SHORT": "0",
+        "ROW_GAINS": "0",
+        "LAYER_ROPE": "0",
+        "POST_OVERLAP": "1",
+        "FAST_YARN": "1",
+        "TAIL_REP_EMA": "1",
+        "CPLM_RECENCY": "1",
+        "CPLM_HEADS": "2",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 588.8,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2836,
+        "train_time_ms": 30149,
+        "step_avg_ms": 28.74,
+        "milestones": {
+          "25": 557,
+          "275": 4408,
+          "500": 10279,
+          "600": 12927,
+          "850": 22605,
+          "975": 27350,
+          "1049": 29993
+        }
+      }
+    }
+  ],
+  "best_name": "sys_rep",
+  "final_env": {
+    "ASYNC_SSMAX": "1",
+    "SHARDED_TAIL_SHIP": "1",
+    "FUSED_DUAL_GATHER": "1",
+    "RANK0_CANON_MASK": "1",
+    "STRATIFIED_MODE": "1",
+    "STRATIFIED_SAMPLED_DW": "0",
+    "STRATIFIED_STAGE2_FRAC": "0.0",
+    "TIGHTA_ANVIL": "0",
+    "STAGE3_BWD_SHORT": "0",
+    "ROW_GAINS": "0",
+    "LAYER_ROPE": "0",
+    "POST_OVERLAP": "1",
+    "FAST_YARN": "1",
+    "TAIL_REP_EMA": "1",
+    "CPLM_RECENCY": "0",
+    "CPLM_HEADS": "1",
+    "SCHEDULE_GROWTH_STEPS": "48"
+  },
+  "elapsed_s": 2339.3,
+  "est_cost_usd": 22.85
+}

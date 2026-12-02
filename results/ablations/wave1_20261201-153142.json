@@ -1,0 +1,226 @@
+{
+  "launch": "wave1_20261201-153142",
+  "smi": "      8 NVIDIA H100 80GB HBM3, 620.70.06, 1980 MHz\n",
+  "runs": [
+    {
+      "label": "0_base414_s0",
+      "cwd": "/base414",
+      "seed": 0,
+      "env": {},
+      "rc": 0,
+      "wall_s": 720.3,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2769,
+        "train_time_ms": 29684,
+        "step_avg_ms": 28.3,
+        "milestones": {
+          "25": 585,
+          "275": 4318,
+          "500": 10011,
+          "600": 12620,
+          "850": 22015,
+          "975": 26904,
+          "1049": 29494
+        }
+      }
+    },
+    {
+      "label": "1_w1_full_s0",
+      "cwd": "/cand",
+      "seed": 0,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "2",
+        "STRATIFIED_SAMPLED_DW": "1",
+        "TIGHTA_ANVIL": "1",
+        "STAGE3_BWD_SHORT": "3",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 344.4,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2818,
+        "train_time_ms": 29103,
+        "step_avg_ms": 27.74,
+        "milestones": {
+          "25": 496,
+          "275": 4230,
+          "500": 9948,
+          "600": 12522,
+          "850": 21775,
+          "975": 26331,
+          "1049": 28893
+        }
+      }
+    },
+    {
+      "label": "2_w1_full_s1",
+      "cwd": "/cand",
+      "seed": 1,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "2",
+        "STRATIFIED_SAMPLED_DW": "1",
+        "TIGHTA_ANVIL": "1",
+        "STAGE3_BWD_SHORT": "3",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 222.6,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2817,
+        "train_time_ms": 29046,
+        "step_avg_ms": 27.69,
+        "milestones": {
+          "25": 487,
+          "275": 4224,
+          "500": 9928,
+          "600": 12502,
+          "850": 21749,
+          "975": 26313,
+          "1049": 28878
+        }
+      }
+    },
+    {
+      "label": "3_base414_s1",
+      "cwd": "/base414",
+      "seed": 1,
+      "env": {},
+      "rc": 0,
+      "wall_s": 286.3,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2766,
+        "train_time_ms": 29792,
+        "step_avg_ms": 28.4,
+        "milestones": {
+          "25": 572,
+          "275": 4309,
+          "500": 10026,
+          "600": 12635,
+          "850": 22036,
+          "975": 26924,
+          "1049": 29513
+        }
+      }
+    },
+    {
+      "label": "4_w1_densedw_s0",
+      "cwd": "/cand",
+      "seed": 0,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "2",
+        "STRATIFIED_SAMPLED_DW": "0",
+        "TIGHTA_ANVIL": "1",
+        "STAGE3_BWD_SHORT": "3",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 263.2,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2809,
+        "train_time_ms": 29111,
+        "step_avg_ms": 27.75,
+        "milestones": {
+          "25": 516,
+          "275": 4251,
+          "500": 9927,
+          "600": 12493,
+          "850": 21796,
+          "975": 26388,
+          "1049": 28943
+        }
+      }
+    },
+    {
+      "label": "5_w1_mode1_s0",
+      "cwd": "/cand",
+      "seed": 0,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "1",
+        "STRATIFIED_SAMPLED_DW": "0",
+        "TIGHTA_ANVIL": "1",
+        "STAGE3_BWD_SHORT": "3",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 268.9,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2774,
+        "train_time_ms": 29230,
+        "step_avg_ms": 27.86,
+        "milestones": {
+          "25": 512,
+          "275": 4251,
+          "500": 9925,
+          "600": 12491,
+          "850": 21896,
+          "975": 26499,
+          "1049": 29061
+        }
+      }
+    },
+    {
+      "label": "6_w1_nobwd3_s0",
+      "cwd": "/cand",
+      "seed": 0,
+      "env": {
+        "ASYNC_SSMAX": "1",
+        "SHARDED_TAIL_SHIP": "1",
+        "FUSED_DUAL_GATHER": "1",
+        "RANK0_CANON_MASK": "1",
+        "STRATIFIED_MODE": "2",
+        "STRATIFIED_SAMPLED_DW": "0",
+        "TIGHTA_ANVIL": "1",
+        "STAGE3_BWD_SHORT": "0",
+        "SCHEDULE_GROWTH_STEPS": "48"
+      },
+      "rc": 0,
+      "wall_s": 218.9,
+      "parsed": {
+        "step": 1049,
+        "total_steps": 1049,
+        "val_loss": 3.2804,
+        "train_time_ms": 29199,
+        "step_avg_ms": 27.84,
+        "milestones": {
+          "25": 480,
+          "275": 4218,
+          "500": 9912,
+          "600": 12488,
+          "850": 21836,
+          "975": 26450,
+          "1049": 29031
+        }
+      }
+    }
+  ],
+  "elapsed_s": 2326.1,
+  "est_cost_usd": 22.73
+}
