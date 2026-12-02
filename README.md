@@ -2,7 +2,7 @@
 
 Certified improvement over live `KellerJordan/modded-nanogpt` Track-1 Short (`PR #414`) on strict **`8× NVIDIA H100 80GB HBM3`** (`driver 620.70.06`, `1980 MHz`, zero H200, zero P-inverse).
 
-> **Full write-up:** [The NanoGPT Record](https://stevehou.io/work/nanogpt-speedrun)
+> **Full write-up:** [The NanoGPT Record](https://stevehou.com/work/nanogpt-speedrun)
 
 | Metric | Result vs. Live `PR #414` |
 |---|---|
